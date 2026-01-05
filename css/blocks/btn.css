@@ -1,0 +1,17 @@
+.btn {
+    border-radius: 8px;
+    background: #2B3143;
+    color: #FFFFFF;
+    padding: 10px;
+    border: none;
+}
+
+.btn--first {
+    font-family: "Noto Sans", "Arial", sans-serif;
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 16px;
+    letter-spacing: 0%;
+    text-align: center;
+    padding: 14px 20px;
+}

@@ -1,0 +1,19 @@
+.header {
+    background: linear-gradient(90deg, #415BD2 0%, #8DA1F7 100%);
+    margin-bottom: 60px;
+}
+
+.header__bottom {
+    display: grid;
+    grid-template-columns: 170px 1fr;
+    gap: 20px;
+    align-items: center;
+    padding-bottom: 20px;
+}
+
+.header__buttons {
+    display: flex;
+    gap: 12px;
+    list-style: none;
+    justify-content: flex-end;
+}

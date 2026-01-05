@@ -1,0 +1,24 @@
+.aside-nav__list {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 60px;
+}
+
+.aside-nav__link {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-family: "Noto Sans", "Arial", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: 0%;
+}
+
+.aside-nav__img {
+    border-radius: 8px;
+}
